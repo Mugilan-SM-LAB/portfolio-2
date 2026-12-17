@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/x-icon" href="2.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet Ethan Morgan, a student developer exploring technology, AI and creative ideas.">
+  <title>Ethan Morgan — Student Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Ethan Morgan home"><span class="brand-mark">e.</span><span>ethan<span class="brand-muted">morgan</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode"><span id="themeIcon">☾</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div><div class="hero-orb orb-three"></div>
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="availability"><span class="pulse-dot"></span><span id="greeting">Hello there</span> — glad you're here</div>
+          <p class="eyebrow">CURIOUS MIND. CREATIVE BUILDER.</p>
+          <h1>Hello, I'm a<br><span class="gradient-text">Student Developer!</span></h1>
+          <p class="hero-subtitle">Passionate about Technology, Programming and Innovation.</p>
+          <p class="role-line">I am a <span id="typedRole" class="typed-role"></span><span class="type-cursor">|</span></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-social"><span>FIND ME AROUND THE WEB</span><a href="https://github.com/" target="_blank" rel="noreferrer">GH ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">IN ↗</a></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div>
+          <div class="profile-frame"><img src="1.jpeg" alt="Portrait of Ethan Morgan" class="profile-image"><div class="profile-caption"><span class="caption-icon">✳</span><span>Ethan Morgan<small>Student · Maker · Dreamer</small></span></div></div>
+          <div class="floating-note note-code"><span class="note-icon">{ }</span><span>building cool<br>things<span class="note-accent">_</span></span></div>
+          <div class="floating-note note-spark">✦ <span>100% curious</span></div>
+          <div class="floating-note note-star">✳</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span>SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">A LITTLE ABOUT ME</span><h2>Curiosity is my <span class="gradient-text">superpower.</span></h2><p>Learning today, building for tomorrow.</p></div>
+        <div class="about-layout">
+          <div class="about-card">
+            <div class="about-card-top"><div class="about-avatar">EM<span>✦</span></div><div><span class="card-label">THE HUMAN BEHIND THE CODE</span><h3>Hey, I'm Ethan!</h3></div></div>
+            <p>I'm a student who loves turning big ideas into things you can actually use. From my first webpage to my latest AI experiment, I'm happiest when I'm learning something new and making something meaningful.</p>
+            <div class="interest-tags"><span>💻 Programming</span><span>🧠 Artificial Intelligence</span><span>📊 Machine Learning</span><span>🌐 Web Development</span><span>🤖 Robotics</span><span>📡 Internet of Things</span></div>
+            <div class="about-extra" id="aboutExtra" hidden><p>My favourite projects bring software and the real world together. I'm always exploring a new tool, sketching out an idea, or figuring out how to make technology more helpful.</p><p><strong>Currently learning:</strong> JavaScript, computer vision &amp; a little bit of everything.</p></div>
+            <button class="text-button" id="aboutToggle" aria-expanded="false" aria-controls="aboutExtra">More about me <span>＋</span></button>
+          </div>
+          <div class="about-side"><div class="side-card side-card-blue"><span class="side-symbol">✦</span><p class="side-number">01<span>/04</span></p><h3>Learn<br>by doing.</h3><p>Every project is a new adventure.</p></div><div class="side-card side-card-pink"><span class="side-symbol">↗</span><p class="side-number">ALWAYS</p><h3>Ideas into<br>impact.</h3><p>Small steps, ambitious dreams.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">MY TOOLKIT</span><h2>Things I love <span class="gradient-text">working with.</span></h2><p>Curiosity first. The tools come next.</p></div>
+        <div class="skills-groups">
+          <div class="skill-group"><div class="group-heading"><span class="group-icon code-icon">&lt;/&gt;</span><div><span class="card-label">THE BUILDING BLOCKS</span><h3>Programming</h3></div></div><div class="skill-grid">
+            <div class="skill-card"><span>🌐</span><b>HTML</b></div><div class="skill-card"><span>🎨</span><b>CSS</b></div><div class="skill-card"><span>⚡</span><b>JavaScript</b></div><div class="skill-card"><span>🐍</span><b>Python</b></div>
+            <div class="skill-card"><span>☕</span><b>Java</b></div><div class="skill-card"><span>🔧</span><b>C</b></div><div class="skill-card"><span>🐘</span><b>PHP</b></div><div class="skill-card"><span>🗃️</span><b>SQL</b></div>
+          </div></div>
+          <div class="skill-group"><div class="group-heading"><span class="group-icon tech-icon">✧</span><div><span class="card-label">THE COOL STUFF</span><h3>Technologies</h3></div></div><div class="skill-grid">
+            <div class="skill-card"><span>🧠</span><b>Artificial Intelligence</b></div><div class="skill-card"><span>📈</span><b>Machine Learning</b></div><div class="skill-card"><span>🔌</span><b>Arduino</b></div><div class="skill-card"><span>📶</span><b>ESP32</b></div>
+            <div class="skill-card"><span>🍓</span><b>Raspberry Pi</b></div><div class="skill-card"><span>📡</span><b>IoT</b></div><div class="skill-card"><span>🐙</span><b>GitHub</b></div><div class="skill-card"><span>🐬</span><b>MySQL</b></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="projects-heading"><div class="section-heading align-left"><span class="eyebrow">SELECTED PROJECTS</span><h2>Ideas that made<br><span class="gradient-text">it out of my head.</span></h2></div><p>A few experiments at the intersection of code, curiosity and making a difference.</p></div>
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all" aria-pressed="true">All projects <span>04</span></button><button class="filter-button" data-filter="ai" aria-pressed="false">AI &amp; Data</button><button class="filter-button" data-filter="impact" aria-pressed="false">For good</button><button class="filter-button" data-filter="hardware" aria-pressed="false">Hardware</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large" data-category="impact hardware">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Drone flying above a landscape" loading="lazy"><span class="project-number">01 / 04</span><span class="project-arrow">↗</span></div><div class="project-info"><div class="project-tags"><span>HARDWARE</span><span>HEALTHCARE</span></div><h3>MedDrone</h3><p>An autonomous drone-based medical transportation system bringing essential supplies closer to the people who need them.</p></div>
+          </article>
+          <article class="project-card" data-category="ai impact">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Green forest valley in a mountain landscape" loading="lazy"><span class="project-number">02 / 04</span><span class="project-arrow">↗</span></div><div class="project-info"><div class="project-tags"><span>AI &amp; DATA</span><span>ENVIRONMENT</span></div><h3>PrithviAI</h3><p>An AI-powered environmental monitoring platform that helps predict pollution and protect our planet.</p></div>
+          </article>
+          <article class="project-card" data-category="ai">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Financial data dashboard on a laptop" loading="lazy"><span class="project-number">03 / 04</span><span class="project-arrow">↗</span></div><div class="project-info"><div class="project-tags"><span>AI &amp; DATA</span><span>FINTECH</span></div><h3>FINCRASH AI</h3><p>A financial risk prediction platform exploring how machine learning can turn complex signals into clearer insights.</p></div>
+          </article>
+          <article class="project-card project-large" data-category="ai impact">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Sunlit green fields stretching to the horizon" loading="lazy"><span class="project-number">04 / 04</span><span class="project-arrow">↗</span></div><div class="project-info"><div class="project-tags"><span>AI &amp; DATA</span><span>AGRICULTURE</span></div><h3>CropGuard</h3><p>An AI-powered agricultural assistant sharing useful insights to help farmers care for healthier, stronger crops.</p></div>
+          </article>
+        </div>
+        <p class="project-note"><span>✦</span> Concept projects — made for learning and imagining what's possible.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-glow"></div><div class="container contact-layout">
+        <div class="contact-copy"><span class="eyebrow">HAVE AN IDEA?</span><h2>Let's make<br>something <span class="gradient-text">matter.</span></h2><p>Have a project in mind, want to talk tech, or just say hello? My inbox is always open.</p>
+          <div class="contact-links"><a href="mailto:ethan.morgan@example.com"><span class="contact-icon">✉</span><span><small>DROP ME A LINE</small>ethan.morgan@example.com</span><b>↗</b></a><a href="https://github.com/" target="_blank" rel="noreferrer"><span class="contact-icon">⌘</span><span><small>FIND MY CODE</small>github.com/ethanmorgan</span><b>↗</b></a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span class="contact-icon">in</span><span><small>LET'S CONNECT</small>linkedin.com/in/ethanmorgan</span><b>↗</b></a></div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <span class="card-label">SEND A LITTLE NOTE</span>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="What should I call you?" autocomplete="name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell me what's on your mind..." required></textarea>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+          <p class="form-note">Demo form — messages aren't sent to a server.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">e.</span><span>ethan<span class="brand-muted">morgan</span></span></a><p>Made with curiosity <span>✦</span> and a little bit of code.</p><p class="footer-time"><span id="currentTime">Loading local time...</span><span id="currentDate"></span></p><a class="footer-top" href="#home">BACK TO TOP ↑</a></div></footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
